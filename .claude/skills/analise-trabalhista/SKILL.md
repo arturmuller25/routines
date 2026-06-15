@@ -1,4 +1,3 @@
-
 ---
 name: analise-trabalhista
 description: Analisa um processo trabalhista brasileiro (PDF) e produz um resumo estruturado padronizado com pedidos do reclamante, defesa da reclamada, riscos por ônus de cada parte, período do contrato e modalidade da dispensa. Use sempre que houver um PDF de processo/ação trabalhista para analisar.
